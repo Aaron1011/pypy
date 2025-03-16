@@ -86,6 +86,8 @@ def make_parse_function(regexs, rules, eof=False):
     parser = PackratParser(rules, rules[0].nonterminal)
     def parse(s):
         tokens = lexer.tokenize(s, eof=eof)
+        print("Tokens: ")
+        print(tokens)
         s = parser.parse(tokens)
         if not we_are_translated():
             try:
