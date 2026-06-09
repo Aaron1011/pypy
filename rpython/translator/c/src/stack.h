@@ -15,7 +15,7 @@
      /* S390X as well has pretty large stack frames. */
 #    define MAX_STACK_SIZE (11 << 18)    /* 2.8 mb */
 #  else
-#    define MAX_STACK_SIZE (3 << 18)    /* 768 kb */
+#    define MAX_STACK_SIZE (3 << 20)    /* 768 kb */
 #  endif
 #endif
 
